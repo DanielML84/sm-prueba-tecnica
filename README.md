@@ -1,6 +1,6 @@
 # Prueba Técnica Full-Stack - SM Sistemas Medioambientales
 
-> **Contexto:** prueba técnica de un proceso de selección. La resolví con ayuda de IA en unas horas (el historial de commits va de las 04:28 a las 06:41 UTC del 6 de marzo de 2026) y fui el primero en entregarla.
+> **Contexto:** prueba técnica de un proceso de selección. No conocía ni había usado antes React, Vite ni las aplicaciones de una sola página (SPA), y la resolví con ayuda de IA en unas horas (el historial de commits va de las 04:28 a las 06:41 UTC del 6 de marzo de 2026). Fui el primero en entregarla.
 
 Desarrollo de una solución Full-Stack compuesta por una API REST en Laravel y una Single Page Application (SPA) en React, cumpliendo con los requerimientos técnicos del proceso de selección.
 
