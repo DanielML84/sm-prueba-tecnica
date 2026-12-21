@@ -1,12 +1,12 @@
 # Prueba Técnica Full-Stack - SM Sistemas Medioambientales
 
+> **Contexto:** prueba técnica de un proceso de selección. La resolví con ayuda de IA en unas horas (el historial de commits va de las 04:28 a las 06:41 UTC del 6 de marzo de 2026) y fui el primero en entregarla.
+
 Desarrollo de una solución Full-Stack compuesta por una API REST en Laravel y una Single Page Application (SPA) en React, cumpliendo con los requerimientos técnicos del proceso de selección.
 
-## 🔗 Enlaces de Producción
+## 🚦 Estado del despliegue
 
-* **Frontend (Vercel):** https://sm-prueba-tecnica.vercel.app
-* **Backend API (Railway):** https://sm-prueba-tecnica-production.up.railway.app/api/posts
-* **Repositorio:** https://github.com/DanielML84/sm-prueba-tecnica
+La solución se desplegó durante la prueba en Vercel (frontend) y Railway (backend y base de datos MySQL). El backend ya no está activo, por lo que la demo en línea no carga datos. El código y los pasos de despliegue siguen documentados abajo y se puede ejecutar en local.
 
 ---
 
